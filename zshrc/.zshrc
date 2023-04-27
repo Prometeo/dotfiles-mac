@@ -113,15 +113,18 @@ export PATH="$HOME/.local/bin/:$PATH"
 ##################################################################
 
 ############################# PYTHON #############################
-alias python=/usr/bin/python3
+# alias python=/usr/bin/python3
+# alias pip='python3 -m pip'
 
 # PYENV
 export PYENV_ROOT="$HOME/.pyenv"
-export PATH="$PYENV_ROOT/bin:$PATH"
+command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
+# export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+eval "$(pyenv init --path)"
 
-if command -v pyenv 1>/dev/null 2>&1; then
-      eval "$(pyenv init --path)"
-fi
+eval "$(pyenv virtualenv-init -)"
+export PYENV_VIRTUALENV_DISABLE_PROMPT=1
 
 ##################################################################
 

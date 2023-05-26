@@ -114,8 +114,6 @@ export PATH="$HOME/.local/bin/:$PATH"
 ##################################################################
 
 ############################# PYTHON #############################
-# alias python=/usr/bin/python3
-# alias pip='python3 -m pip'
 
 # PYENV
 export PYENV_ROOT="$HOME/.pyenv"
@@ -143,3 +141,6 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
 [ -s "/Users/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/Users/prometeo/.scm_breeze/scm_breeze.sh"
+
+##################### Import env variables #####################
+source $HOME/dotfiles/env_vars/variables

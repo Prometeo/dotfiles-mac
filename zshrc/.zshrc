@@ -2,7 +2,7 @@
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # Path to your oh-my-zsh installation.
-export ZSH=$HOME/.oh-my-zsh
+# export ZSH=$HOME/.oh-my-zsh
 
 # Set name of the theme to load. Optionally, if you set this to "random"
 # it'll load a random theme each time that oh-my-zsh is loaded.
@@ -51,9 +51,9 @@ export ZSH=$HOME/.oh-my-zsh
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+# plugins=(git)
 
-source $ZSH/oh-my-zsh.sh
+# source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
@@ -83,15 +83,29 @@ source $ZSH/oh-my-zsh.sh
 
 
 #############################  Antigen #############################
-source $HOME/.antigen.zsh
-antigen bundle docker
-antigen bundle zsh-users/zsh-syntax-highlighting
-antigen bundle zsh-users/zsh-completions
-antigen bundle zsh-users/zsh-autosuggestions
-antigen bundle wfxr/forgit
-# Tell Antigen that you're done.
-antigen apply
+# source $HOME/.antigen.zsh
+# antigen bundle docker
+# antigen bundle zsh-users/zsh-syntax-highlighting
+# antigen bundle zsh-users/zsh-completions
+# antigen bundle zsh-users/zsh-autosuggestions
+# antigen bundle wfxr/forgit
+# # Tell Antigen that you're done.
+# antigen apply
 ####################################################################
+
+
+################################## PLUGINS ##################################
+autoload -Uz compinit
+compinit
+
+[ -s "/Users/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/Users/prometeo/.scm_breeze/scm_breeze.sh"
+source $HOME/dotfiles/zshrc/modules/forgit/forgit.plugin.zsh
+source $HOME/dotfiles/zshrc/modules/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
+source $HOME/dotfiles/zshrc/modules/zsh-completions/zsh-completions.plugin.zsh
+source $HOME/dotfiles/zshrc/modules/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source $HOME/dotfiles/zshrc/modules/aliases/aliases.plugin.zsh
+
+#############################################################################
 
 
 ##################################  Rust  ##################################
@@ -136,11 +150,5 @@ eval "$(starship init zsh)"
 eval [ -s "/home/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/home/prometeo/.scm_breeze/scm_breeze.sh"
 #############################################################
 
-
-export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-
-[ -s "/Users/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/Users/prometeo/.scm_breeze/scm_breeze.sh"
-
 ##################### Import env variables #####################
-source $HOME/dotfiles/env_vars/variables
+# source $HOME/dotfiles/env_vars/variables

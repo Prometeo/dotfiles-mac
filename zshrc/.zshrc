@@ -152,3 +152,7 @@ eval [ -s "/home/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/home/prometeo
 
 ##################### Import env variables #####################
 # source $HOME/dotfiles/env_vars/variables
+
+#################### Enable ctrl arrows ####################
+bindkey '^[[1;5D' backward-word
+bindkey '^[[1;5C' forward-word

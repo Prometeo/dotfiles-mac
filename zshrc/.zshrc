@@ -157,3 +157,7 @@ eval [ -s "/home/prometeo/.scm_breeze/scm_breeze.sh" ] && source "/home/prometeo
 bindkey -e
 bindkey ";5C" forward-word
 bindkey ";5D" backward-word
+
+################ Case insensitive completions ################
+autoload -Uz compinit && compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'

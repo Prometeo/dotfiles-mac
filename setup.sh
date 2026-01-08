@@ -11,6 +11,7 @@ useronly=(
     aliases
     bat
     jsbeautifyrc
+    helix
     nushell
     procs
     pycodestyle
